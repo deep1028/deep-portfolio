@@ -2,7 +2,7 @@
 
 A personal portfolio website showcasing my work, skills, and services as a web developer and founder of CoreEdge Studio.
 
-🔗 **Live Site:** 
+🔗 **Live Site:** https://deep-portfolio-wheat.vercel.app/
 
 ---
 
@@ -57,7 +57,7 @@ This portfolio represents my work as a web developer focused on building clean, 
 
 ```bash
 # Clone the repository
-git clone https://github.com/deep1028/YOUR_REPO_NAME.git
+git clone https://github.com/deep1028/deep-portfolio.git
 
 # Open in browser
 # Just open index.html directly in your browser
@@ -69,7 +69,7 @@ git clone https://github.com/deep1028/YOUR_REPO_NAME.git
 ## Contact
 
 **Deep Valand**
-- 🌐 Portfolio:
+- 🌐 Portfolio:https://deep-portfolio-wheat.vercel.app/
 - 💼 LinkedIn: [linkedin.com/in/deep-valand-037985355](https://www.linkedin.com/in/deep-valand-037985355/)
 - 🐙 GitHub: [github.com/deep1028](https://github.com/deep1028)
 - 📸 Instagram: [@coreedge_studio](https://www.instagram.com/coreedge_studio/)
